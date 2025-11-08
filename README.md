@@ -4,7 +4,7 @@
 
 ## Always run this first to make sure your global tools are updated.
 ```powershell
-dotnet tool update --global dotnet-ef`
+dotnet tool update --global dotnet-ef
 ```
 
 ## Install Nuget Packages - this will install the latest stable release.
