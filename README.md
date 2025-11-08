@@ -1,4 +1,5 @@
-# EF CORE Cheat Sheet for Database First : Updated 2025-11-08
+# EF CORE Cheat Sheet for Database First
+#### Updated 2025-11-08
 #### The first section is simple and straight-forward, just enough to get going. Refer to the TLDR section for more information.
 
 ## Always run this first to make sure your global tools are updated.
