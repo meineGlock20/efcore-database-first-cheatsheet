@@ -3,34 +3,52 @@
 #### The first section is simple and straight-forward, just enough to get going. Refer to the TLDR section for more information.
 
 ## Always run this first to make sure your global tools are updated.
-`dotnet tool update --global dotnet-ef`
+```powershell
+dotnet tool update --global dotnet-ef`
+```
 
 ## Install Nuget Packages - this will install the latest stable release.
 SQL Server:
 
-`dotnet add package Microsoft.EntityFrameworkCore.SqlServer`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.SqlServer
+```
 
-`dotnet add package Microsoft.EntityFrameworkCore.Design`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.Design
+```
 
-`dotnet add package Microsoft.EntityFrameworkCore.Tools`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+```
 
 SQLite:
 
-`dotnet add package Microsoft.EntityFrameworkCore.Sqlite`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.Sqlite
+```
 
-`dotnet add package Microsoft.EntityFrameworkCore.Design`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.Design
+```
 
-`dotnet add package Microsoft.EntityFrameworkCore.Tools`
+```powershell
+dotnet add package Microsoft.EntityFrameworkCore.Tools
+```
 
 ## Scaffold the entire database.
 
 SQL Server:
 
-`dotnet ef dbcontext scaffold "Server=.;Database=MyDb;Trusted_Connection=True;TrustServerCertificate=True" Microsoft.EntityFrameworkCore.SqlServer -o Models`
+```powershell
+dotnet ef dbcontext scaffold "Server=.;Database=MyDb;Trusted_Connection=True;TrustServerCertificate=True" Microsoft.EntityFrameworkCore.SqlServer -o Models
+```
 
 SQLite:
 
-`dotnet ef dbcontext scaffold "Data Source=.\MyDb.sqlite" Microsoft.EntityFrameworkCore.Sqlite -o Models`
+```powershell
+dotnet ef dbcontext scaffold "Data Source=.\MyDb.sqlite" Microsoft.EntityFrameworkCore.Sqlite -o Models
+```
 
 ### Common Flags
 
